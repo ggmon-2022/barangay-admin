@@ -7,6 +7,7 @@ import ResidentsPage from '@/pages/ResidentsPage.vue'
 import TransactionsPage from '@/pages/TransactionsPage.vue'
 import RegistrationPage from '@/pages/RegistrationPage.vue'
 import ReportsPage from '@/pages/ReportsPage.vue'
+import NotFoundPage from '@/pages/NotFoundPage.vue'
 
 const routes = [
   {
@@ -42,6 +43,11 @@ const routes = [
     path: '/reports',
     component: ReportsPage,
     meta: { requiresAuth: true }
+  },
+  {
+    path: '/:pathMatch(.*)*',
+    component: NotFoundPage,
+    meta: { requiresAuth: false }
   }
 ]
 
