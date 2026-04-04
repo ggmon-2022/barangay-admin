@@ -7,6 +7,7 @@ import ResidentsPage from '@/pages/ResidentsPage.vue'
 import TransactionsPage from '@/pages/TransactionsPage.vue'
 import RegistrationPage from '@/pages/RegistrationPage.vue'
 import ReportsPage from '@/pages/ReportsPage.vue'
+import AnalysisPage from '@/pages/AnalysisPage.vue'
 import NotFoundPage from '@/pages/NotFoundPage.vue'
 
 const routes = [
@@ -40,8 +41,8 @@ const routes = [
     meta: { requiresAuth: true }
   },
   {
-    path: '/reports',
-    component: ReportsPage,
+    path: '/analysis',
+    component: AnalysisPage,
     meta: { requiresAuth: true }
   },
   {

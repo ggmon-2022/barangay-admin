@@ -31,14 +31,14 @@
             </span>
           </button>
 
-          <button class="bg-[#ffdb45] hover:bg-[#ffe570] transition-transform active:scale-95 flex items-center p-4 rounded-xl shadow-[0_6px_0_#d4b424]">
+          <router-link to="/analysis" class="bg-[#ffdb45] hover:bg-[#ffe570] transition-transform active:scale-95 flex items-center p-4 rounded-xl shadow-[0_6px_0_#d4b424]">
             <div class="bg-white rounded-full p-4 mr-6 shadow-inner">
               <img src="@/assets/analysis.png" class="w-14 h-14" />
             </div>
             <span class="text-[38px] font-black text-[#ff3b3b] flex-1 text-center uppercase">
               Analysis
             </span>
-          </button>
+          </router-link>
 
         </div>
       </div>
